@@ -8,7 +8,7 @@ In this video course, I cover:
 
 ---
 
-## Pre-Class Checklist
+## Pre-Course Checklist
 
 Complete these steps (discussed below) to run the notebooks locally:
 
